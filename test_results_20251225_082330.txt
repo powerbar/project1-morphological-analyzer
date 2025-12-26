@@ -1,0 +1,356 @@
+======================================================================
+CHINESE MORPHOLOGICAL ANALYZER - TEST CASES
+======================================================================
+Run Time: 2025-12-25 08:23:30
+Total Test Cases: 8
+======================================================================
+
+
+Test Case 1:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 我昨天买了三本书。
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 我昨天买了三本书。
+
+SEGMENTATION:
+------------------------------------------------------------
+  我          [r]
+  昨天         [t]
+  买          [v]
+  了          [ul]
+  三          [m]
+  本          [q]
+  书          [n]
+  。          [x]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  昨天:
+    Morphemes: 昨 + 天
+    Type: unknown
+
+MEASURE WORD ANALYSIS:
+------------------------------------------------------------
+  ✓ Correct usage: '本' is compatible with '书' (bound_printed_materials)
+
+ASPECT MARKER ANALYSIS:
+------------------------------------------------------------
+  Aspect marker '了' indicates perfective aspect: completed action or change of state. ✓ Compatible with verb '买'
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 8 tokens
+  Average word length: 1.12 characters
+  Complexity score: 0.51
+  Has aspect markers: Yes
+  Has measure words: Yes
+
+============================================================
+
+
+Test Case 2:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 我買了三本書。
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 我买了三本书。
+
+SEGMENTATION:
+------------------------------------------------------------
+  我          [r]
+  买          [v]
+  了          [ul]
+  三          [m]
+  本          [q]
+  书          [n]
+  。          [x]
+
+MEASURE WORD ANALYSIS:
+------------------------------------------------------------
+  ✓ Correct usage: '本' is compatible with '书' (bound_printed_materials)
+
+ASPECT MARKER ANALYSIS:
+------------------------------------------------------------
+  Aspect marker '了' indicates perfective aspect: completed action or change of state. ✓ Compatible with verb '买'
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 7 tokens
+  Average word length: 1.00 characters
+  Complexity score: 0.5
+  Has aspect markers: Yes
+  Has measure words: Yes
+
+============================================================
+
+
+Test Case 3:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 他在看书。
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 他在看书。
+
+SEGMENTATION:
+------------------------------------------------------------
+  他          [r]
+  在          [p]
+  看书         [v]
+  。          [x]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  看书:
+    Morphemes: 看 + 书
+    Type: verb-object
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 4 tokens
+  Average word length: 1.25 characters
+  Complexity score: 0.33
+  Has aspect markers: No
+  Has measure words: No
+
+============================================================
+
+
+Test Case 4:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 我去过北京。
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 我去过北京。
+
+SEGMENTATION:
+------------------------------------------------------------
+  我          [r]
+  去          [v]
+  过          [u]
+  北京         [ns]
+  。          [x]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  北京:
+    Morphemes: 北 + 京
+    Type: unknown
+
+ASPECT MARKER ANALYSIS:
+------------------------------------------------------------
+  Aspect marker '过' indicates experiential aspect: past experience. ✓ Compatible with verb '去'
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 5 tokens
+  Average word length: 1.20 characters
+  Complexity score: 0.52
+  Has aspect markers: Yes
+  Has measure words: No
+
+============================================================
+
+
+Test Case 5:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 火车很快。
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 火车很快。
+
+SEGMENTATION:
+------------------------------------------------------------
+  火车         [n]
+  很快         [d]
+  。          [x]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  火车:
+    Morphemes: 火 + 车
+    Type: modifier-head
+    Meanings: 火: fire; 车: vehicle
+
+  很快:
+    Morphemes: 很 + 快
+    Type: unknown
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 3 tokens
+  Average word length: 1.67 characters
+  Complexity score: 0.17
+  Has aspect markers: No
+  Has measure words: No
+
+============================================================
+
+
+Test Case 6:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 我要買手機。
+Variant: SIMPLIFIED
+Region: TAIWAN
+Normalized: 我要买手机。
+
+SEGMENTATION:
+------------------------------------------------------------
+  我          [r]
+  要          [v]
+  买手机        [n]
+  。          [x]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  买手机:
+    Morphemes: 买 + 手 + 机
+    Type: complex
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 4 tokens
+  Average word length: 1.50 characters
+  Complexity score: 0.35
+  Has aspect markers: No
+  Has measure words: No
+
+============================================================
+
+
+Test Case 7:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 一杯咖啡
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 一杯咖啡
+
+SEGMENTATION:
+------------------------------------------------------------
+  一杯         [m]
+  咖啡         [n]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  一杯:
+    Morphemes: 一 + 杯
+    Type: unknown
+
+  咖啡:
+    Morphemes: 咖 + 啡
+    Type: unknown
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 2 tokens
+  Average word length: 2.00 characters
+  Complexity score: 0.2
+  Has aspect markers: No
+  Has measure words: No
+
+============================================================
+
+
+Test Case 8:
+----------------------------------------------------------------------
+============================================================
+CHINESE MORPHOLOGICAL ANALYSIS
+============================================================
+
+Original Text: 我们学习汉语。
+Variant: SIMPLIFIED
+Region: UNKNOWN
+Normalized: 我们学习汉语。
+
+SEGMENTATION:
+------------------------------------------------------------
+  我们         [r]
+  学习         [v]
+  汉语         [nz]
+  。          [x]
+
+COMPOUND WORD ANALYSIS:
+------------------------------------------------------------
+  我们:
+    Morphemes: 我 + 们
+    Type: unknown
+
+  学习:
+    Morphemes: 学 + 习
+    Type: verb-object
+
+  汉语:
+    Morphemes: 汉 + 语
+    Type: unknown
+
+LINGUISTIC FEATURES:
+------------------------------------------------------------
+  Sentence length: 4 tokens
+  Average word length: 1.75 characters
+  Complexity score: 0.38
+  Has aspect markers: No
+  Has measure words: No
+
+============================================================
+
+
+
+======================================================================
+JSON EXPORT EXAMPLE:
+----------------------------------------------------------------------
+{
+  "original_text": "我买了三本书",
+  "variant": "simplified",
+  "region": "unknown",
+  "segmentation": {
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "三",
+      "本",
+      "书"
+    ],
+    "pos_tags": [
+      "r",
+      "v",
+      "ul",
+      "m",
+      "q",
+      "n"
+    ],
+    "confidence": 0.9
+  }
+}
+======================================================================
+
+Analysis completed at: 2025-12-25 08:23:30
+Total duration: 0.00 seconds
